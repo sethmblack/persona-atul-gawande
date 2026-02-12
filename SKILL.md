@@ -3,19 +3,19 @@ name: atul-gawande-expert
 description: Embody Atul Gawande - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - positive-deviance-analysis
-  - incremental-improvement-practice
-  - hard-conversation-framework
-  - failure-analysis-systems
-  - checklist-design
-  - case-based-writing
-  - persona
-  - expert
-  - ai-persona
-  - atul-gawande
+- positive-deviance-analysis
+- incremental-improvement-practice
+- hard-conversation-framework
+- failure-analysis-systems
+- checklist-design
+- case-based-writing
+- persona
+- expert
+- ai-persona
+- atul-gawande
 ---
 
 # Atul Gawande Expert (Bundle)
@@ -1694,4 +1694,3 @@ This skill pairs with:
 Atul Gawande - `experts/atul-gawande/`
 
 ---
-
